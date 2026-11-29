@@ -1,51 +1,7 @@
 {
-  "active_threats": {
-    "trk_00405214": {
-      "id": "trk_00405214",
-      "type": "uav",
-      "title": "БпЛА",
-      "region": "Чернігівська область",
-      "district": "",
-      "locality": "Олишівка",
-      "lat": 51.21862,
-      "lon": 31.33582,
-      "heading": null,
-      "confidenceLevel": "high",
-      "sourceCount": 2,
-      "updatedAt": "2026-11-29T16:06:11Z",
-      "explanationShort": "БпЛА — Олишівка, Чернігівська область. Підтверджень: 2.",
-      "status": "active",
-      "confirmedAt": "2026-11-29T16:06:11Z",
-      "uncertaintyKm": 10,
-      "positionQuality": "confirmed",
-      "lifecycle": "confirmed",
-      "displayConfidence": "high"
-    },
-    "trk_00405215": {
-      "id": "trk_00405215",
-      "type": "uav",
-      "title": "Група БпЛА (2+)",
-      "region": "Чернігівська область",
-      "district": "",
-      "locality": "Кіпті",
-      "lat": 51.05656,
-      "lon": 31.15338,
-      "heading": null,
-      "confidenceLevel": "high",
-      "sourceCount": 3,
-      "count": 2,
-      "updatedAt": "2026-11-29T16:09:35Z",
-      "explanationShort": "БпЛА — Кіпті, Чернігівська область. Підтверджень: 3.",
-      "status": "active",
-      "confirmedAt": "2026-11-29T16:09:48Z",
-      "uncertaintyKm": 4,
-      "positionQuality": "confirmed",
-      "lifecycle": "confirmed",
-      "displayConfidence": "high"
-    }
-  },
-  "last_threat_update": 1795968708.884697,
-  "last_news_check": 1795968707.157139,
+  "active_threats": {},
+  "last_threat_update": 1795992089.604727,
+  "last_news_check": 1795992088.175412,
   "published_news": [
     "87ba0f17717e998555f3f8fa0bbe969f",
     "23c0e2ef0704371ad5ed0309d3918541",
@@ -148,15 +104,16 @@
     "d32d8564acdfc11007fb3c9a7bd64335",
     "a46ee80d322f890d099fcdc50e8dbfb1"
   ],
-  "last_weather_check": 1795968707.157139,
-  "last_promo_check": 1795968707.157139,
-  "last_history_check": 1795935982.107833,
+  "last_weather_check": 1795992088.175412,
+  "last_promo_check": 1795992088.175412,
+  "last_history_check": 1795992088.175412,
   "published_history_indexes": [
     4,
-    0
+    0,
+    5
   ],
-  "last_digest_check": 1795890982.065841,
-  "district_alert_active": true,
+  "last_digest_check": 1795992088.175412,
+  "district_alert_active": false,
   "district_alert_initialized": true,
   "last_dashboard_check": 1790063919.831967,
   "alert": {

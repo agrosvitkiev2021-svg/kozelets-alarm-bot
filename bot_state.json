@@ -1,7 +1,79 @@
 {
-  "active_threats": {},
-  "last_threat_update": 1796464099.028602,
-  "last_news_check": 1796877542.417918,
+  "active_threats": {
+    "trk_00436028": {
+      "id": "trk_00436028",
+      "type": "uav",
+      "title": "БпЛА",
+      "region": "Чернігівська область",
+      "district": "",
+      "locality": "Десна",
+      "lat": 50.93675116438423,
+      "lon": 30.849634217204322,
+      "heading": 237.922,
+      "confidenceLevel": "high",
+      "sourceCount": 2,
+      "updatedAt": "2026-12-10T20:14:24Z",
+      "explanationShort": "БпЛА — Десна, Чернігівська область. Підтверджень: 2.",
+      "status": "active",
+      "confirmedAt": "2026-12-10T20:01:03Z",
+      "uncertaintyKm": 15.8,
+      "positionQuality": "confirmed",
+      "trail": [
+        {
+          "lat": 51.21862,
+          "lon": 31.33582,
+          "t": "2026-12-10T18:17:35Z"
+        },
+        {
+          "lat": 51.05310643431583,
+          "lon": 31.138361641743053,
+          "t": "2026-12-10T18:55:31Z"
+        },
+        {
+          "lat": 51.03993421333657,
+          "lon": 31.13303229087563,
+          "t": "2026-12-10T19:20:25Z"
+        },
+        {
+          "lat": 51.05497353708762,
+          "lon": 31.152558686500484,
+          "t": "2026-12-10T19:44:12Z"
+        },
+        {
+          "lat": 50.93675116438423,
+          "lon": 30.849634217204322,
+          "t": "2026-12-10T20:01:03Z"
+        }
+      ],
+      "lifecycle": "confirmed",
+      "displayConfidence": "high"
+    },
+    "trk_00436437": {
+      "id": "trk_00436437",
+      "type": "uav",
+      "title": "БпЛА",
+      "region": "Чернігівська область",
+      "district": "",
+      "locality": "Олишівка",
+      "lat": 51.2987319986922,
+      "lon": 31.401118185270846,
+      "heading": 207.051,
+      "confidenceLevel": "medium",
+      "sourceCount": 5,
+      "updatedAt": "2026-12-10T20:14:24Z",
+      "explanationShort": "БпЛА курсом на Олишівка. Підтверджень: 5.",
+      "status": "active",
+      "confirmedAt": "2026-12-10T20:14:24Z",
+      "uncertaintyKm": 10,
+      "positionQuality": "approx",
+      "lifecycle": "uncertain",
+      "displayConfidence": "medium",
+      "destination": true,
+      "presumptiveCourse": true
+    }
+  },
+  "last_threat_update": 1796933685.767986,
+  "last_news_check": 1796933683.292633,
   "published_news": [
     "87ba0f17717e998555f3f8fa0bbe969f",
     "23c0e2ef0704371ad5ed0309d3918541",
@@ -104,14 +176,15 @@
     "d32d8564acdfc11007fb3c9a7bd64335",
     "a46ee80d322f890d099fcdc50e8dbfb1"
   ],
-  "last_weather_check": 1796877542.417918,
-  "last_promo_check": 1796877542.417918,
-  "last_history_check": 1796877542.417918,
+  "last_weather_check": 1796933683.292633,
+  "last_promo_check": 1796933683.292633,
+  "last_history_check": 1796933683.292633,
   "published_history_indexes": [
-    6
+    6,
+    0
   ],
   "last_digest_check": 1796877542.417918,
-  "district_alert_active": false,
+  "district_alert_active": true,
   "district_alert_initialized": true,
   "last_dashboard_check": 1790063919.831967,
   "alert": {

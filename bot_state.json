@@ -4,7 +4,7 @@
   "last_weather_check": 1796979297.895858,
   "last_promo_check": 1796979297.895858,
   "last_digest_check": 1796979297.895858,
-  "district_alert_active": true,
+  "district_alert_active": false,
   "district_alert_initialized": true,
   "last_news_check": 1796933683.292633,
   "published_news": [

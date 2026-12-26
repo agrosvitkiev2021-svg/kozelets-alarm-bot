@@ -1,67 +1,7 @@
 {
-  "active_threats": {
-    "trk_00473955": {
-      "id": "trk_00473955",
-      "type": "uav",
-      "title": "БпЛА",
-      "region": "Чернігівська область",
-      "district": "",
-      "locality": "Морівськ",
-      "lat": 51.09202022247834,
-      "lon": 31.02107213086419,
-      "heading": 265.231,
-      "confidenceLevel": "medium",
-      "sourceCount": 7,
-      "updatedAt": "2026-12-26T14:00:58Z",
-      "explanationShort": "БпЛА курсом на Морівськ. Підтверджень: 7.",
-      "status": "active",
-      "confirmedAt": "2026-12-26T14:00:58Z",
-      "uncertaintyKm": 25,
-      "positionQuality": "approx",
-      "trail": [
-        {
-          "lat": 51.57817,
-          "lon": 31.78738,
-          "t": "2026-12-26T13:49:22Z"
-        },
-        {
-          "lat": 51.3729,
-          "lon": 31.64604,
-          "t": "2026-12-26T13:53:32Z"
-        },
-        {
-          "lat": 51.28805,
-          "lon": 31.54106,
-          "t": "2026-12-26T13:55:50Z"
-        },
-        {
-          "lat": 51.2477,
-          "lon": 31.45803,
-          "t": "2026-12-26T13:57:53Z"
-        },
-        {
-          "lat": 51.14037,
-          "lon": 31.36464,
-          "t": "2026-12-26T13:58:55Z"
-        },
-        {
-          "lat": 51.10276,
-          "lon": 31.21509,
-          "t": "2026-12-26T13:59:57Z"
-        },
-        {
-          "lat": 51.08463,
-          "lon": 30.87838,
-          "t": "2026-12-26T14:00:58Z"
-        }
-      ],
-      "lifecycle": "uncertain",
-      "displayConfidence": "medium",
-      "destination": true
-    }
-  },
-  "last_threat_update": 1798293841.248332,
-  "last_weather_check": 1798293839.800767,
+  "active_threats": {},
+  "last_threat_update": 1798310847.698892,
+  "last_weather_check": 1798310846.715066,
   "last_promo_check": 1798293839.800767,
   "last_digest_check": 1798232120.009572,
   "district_alert_active": true,

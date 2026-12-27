@@ -1,50 +1,164 @@
 {
   "active_threats": {
-    "trk_00478182": {
-      "id": "trk_00478182",
+    "trk_00478531": {
+      "id": "trk_00478531",
       "type": "uav",
       "title": "БпЛА",
       "region": "Чернігівська область",
       "district": "",
-      "locality": "Десна",
-      "lat": 50.90949340758354,
-      "lon": 31.040342916093802,
-      "heading": 269.617,
-      "confidenceLevel": "medium",
-      "sourceCount": 3,
-      "count": 2,
-      "updatedAt": "2026-12-27T19:28:36Z",
-      "explanationShort": "БпЛА курсом на Десна. Підтверджень: 3.",
+      "locality": "Морівськ",
+      "lat": 51.08463,
+      "lon": 30.87838,
+      "heading": 239.72,
+      "confidenceLevel": "high",
+      "sourceCount": 13,
+      "updatedAt": "2026-12-27T23:09:42Z",
+      "explanationShort": "БпЛА — Морівськ, Чернігівська область. Підтверджень: 13.",
       "status": "active",
-      "confirmedAt": "2026-12-27T19:28:36Z",
+      "confirmedAt": "2026-12-27T23:08:53Z",
       "uncertaintyKm": 10,
+      "positionQuality": "confirmed",
+      "trail": [
+        {
+          "lat": 51.04772,
+          "lon": 31.88844,
+          "t": "2026-12-27T22:58:20Z"
+        },
+        {
+          "lat": 51.05269,
+          "lon": 31.54802,
+          "t": "2026-12-27T23:03:11Z"
+        },
+        {
+          "lat": 51.21862,
+          "lon": 31.33582,
+          "t": "2026-12-27T23:05:27Z"
+        },
+        {
+          "lat": 51.20287,
+          "lon": 31.19955,
+          "t": "2026-12-27T23:07:57Z"
+        },
+        {
+          "lat": 51.08463,
+          "lon": 30.87838,
+          "t": "2026-12-27T23:08:53Z"
+        }
+      ],
+      "lifecycle": "confirmed",
+      "displayConfidence": "high"
+    },
+    "trk_00478551": {
+      "id": "trk_00478551",
+      "type": "uav",
+      "title": "БпЛА",
+      "region": "Чернігівська область",
+      "district": "",
+      "locality": "Хрещате",
+      "lat": 51.1385013287061,
+      "lon": 31.408961393010603,
+      "heading": 273.81,
+      "confidenceLevel": "medium",
+      "sourceCount": 1,
+      "updatedAt": "2026-12-27T23:07:13Z",
+      "explanationShort": "БпЛА курсом на Хрещате. Підтверджень: 1.",
+      "status": "active",
+      "confirmedAt": "2026-12-27T23:07:13Z",
+      "uncertaintyKm": 4,
       "positionQuality": "approx",
       "trail": [
         {
-          "lat": 50.91,
-          "lon": 31.129,
-          "t": "2026-12-27T19:06:41Z"
+          "lat": 51.59374,
+          "lon": 32.78931,
+          "t": "2026-12-27T22:51:48Z"
         },
         {
-          "lat": 50.908018165038136,
-          "lon": 30.78217888167411,
-          "t": "2026-12-27T19:15:00Z"
+          "lat": 51.3165,
+          "lon": 32.58114,
+          "t": "2026-12-27T22:54:54Z"
         },
         {
-          "lat": 50.90770246890443,
-          "lon": 30.726932058274855,
-          "t": "2026-12-27T19:28:36Z"
+          "lat": 51.17381,
+          "lon": 32.48388,
+          "t": "2026-12-27T22:56:56Z"
+        },
+        {
+          "lat": 51.09764,
+          "lon": 32.24204,
+          "t": "2026-12-27T22:58:59Z"
+        },
+        {
+          "lat": 51.14091,
+          "lon": 31.97299,
+          "t": "2026-12-27T23:01:03Z"
+        },
+        {
+          "lat": 51.13429,
+          "lon": 31.51239,
+          "t": "2026-12-27T23:05:08Z"
+        },
+        {
+          "lat": 51.14037,
+          "lon": 31.36464,
+          "t": "2026-12-27T23:07:13Z"
         }
       ],
       "lifecycle": "uncertain",
       "displayConfidence": "medium",
       "destination": true
+    },
+    "trk_00478576": {
+      "id": "trk_00478576",
+      "type": "uav",
+      "title": "БпЛА",
+      "region": "Чернігівська область",
+      "district": "",
+      "locality": "Підлісне",
+      "lat": 51.22624214130699,
+      "lon": 31.209429037692537,
+      "heading": 212.059,
+      "confidenceLevel": "medium",
+      "sourceCount": 1,
+      "count": 1,
+      "updatedAt": "2026-12-27T23:09:15Z",
+      "explanationShort": "БпЛА курсом на Підлісне. Підтверджень: 1.",
+      "status": "active",
+      "confirmedAt": "2026-12-27T23:09:15Z",
+      "uncertaintyKm": 25,
+      "positionQuality": "approx",
+      "lifecycle": "uncertain",
+      "displayConfidence": "medium",
+      "destination": true,
+      "presumptiveCourse": true
+    },
+    "trk_00478578": {
+      "id": "trk_00478578",
+      "type": "uav",
+      "title": "БпЛА",
+      "region": "Чернігівська область",
+      "district": "",
+      "locality": "Чемер",
+      "lat": 51.18214606375656,
+      "lon": 31.282443930477896,
+      "heading": 208.052,
+      "confidenceLevel": "medium",
+      "sourceCount": 2,
+      "updatedAt": "2026-12-27T23:10:26Z",
+      "explanationShort": "БпЛА курсом на Чемер. Підтверджень: 2.",
+      "status": "active",
+      "confirmedAt": "2026-12-27T23:10:26Z",
+      "uncertaintyKm": 4,
+      "positionQuality": "approx",
+      "lifecycle": "uncertain",
+      "displayConfidence": "medium",
+      "destination": true,
+      "presumptiveCourse": true
     }
   },
   "last_threat_update": 1798383433.962667,
   "last_weather_check": 1798399830.678919,
-  "last_promo_check": 1798383432.266293,
-  "last_digest_check": 1798324152.06319,
+  "last_promo_check": 1798413085.947015,
+  "last_digest_check": 1798413085.947015,
   "district_alert_active": true,
   "district_alert_initialized": true,
   "last_news_check": 1796933683.292633,

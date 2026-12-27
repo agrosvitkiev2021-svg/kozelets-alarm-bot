@@ -1,8 +1,117 @@
 {
-  "active_threats": {},
-  "last_threat_update": 1798310847.698892,
-  "last_weather_check": 1798357938.248756,
-  "last_promo_check": 1798357938.248756,
+  "active_threats": {
+    "trk_00477304": {
+      "id": "trk_00477304",
+      "type": "uav",
+      "title": "БпЛА",
+      "region": "Чернігівська область",
+      "district": "",
+      "locality": "Чемер",
+      "lat": 51.12799711460473,
+      "lon": 31.07758632025582,
+      "heading": 106.351,
+      "confidenceLevel": "medium",
+      "sourceCount": 1,
+      "updatedAt": "2026-12-27T14:49:06Z",
+      "explanationShort": "БпЛА курсом на Чемер. Підтверджень: 1.",
+      "status": "active",
+      "confirmedAt": "2026-12-27T14:49:06Z",
+      "uncertaintyKm": 4,
+      "positionQuality": "approx",
+      "trail": [
+        {
+          "lat": 51.51799,
+          "lon": 31.91615,
+          "t": "2026-12-27T14:39:52Z"
+        },
+        {
+          "lat": 51.68015,
+          "lon": 31.84134,
+          "t": "2026-12-27T14:39:53Z"
+        },
+        {
+          "lat": 51.32821,
+          "lon": 31.68051,
+          "t": "2026-12-27T14:42:58Z"
+        },
+        {
+          "lat": 51.44411,
+          "lon": 31.69186,
+          "t": "2026-12-27T14:42:58Z"
+        },
+        {
+          "lat": 51.29443,
+          "lon": 31.63547,
+          "t": "2026-12-27T14:43:59Z"
+        },
+        {
+          "lat": 51.19883,
+          "lon": 31.60165,
+          "t": "2026-12-27T14:45:02Z"
+        },
+        {
+          "lat": 51.28805,
+          "lon": 31.54106,
+          "t": "2026-12-27T14:45:02Z"
+        },
+        {
+          "lat": 51.14037,
+          "lon": 31.36464,
+          "t": "2026-12-27T14:46:03Z"
+        },
+        {
+          "lat": 51.2477,
+          "lon": 31.45803,
+          "t": "2026-12-27T14:46:03Z"
+        },
+        {
+          "lat": 51.15891,
+          "lon": 30.91242,
+          "t": "2026-12-27T14:48:05Z"
+        },
+        {
+          "lat": 51.14037,
+          "lon": 31.36464,
+          "t": "2026-12-27T14:48:05Z"
+        },
+        {
+          "lat": 51.10276,
+          "lon": 31.21509,
+          "t": "2026-12-27T14:49:06Z"
+        }
+      ],
+      "lifecycle": "uncertain",
+      "displayConfidence": "medium",
+      "destination": true
+    },
+    "trk_00477335": {
+      "id": "trk_00477335",
+      "type": "uav",
+      "title": "БпЛА",
+      "region": "Чернігівська область",
+      "district": "",
+      "locality": "Вовчок",
+      "lat": 51.23153922081027,
+      "lon": 31.12568791013687,
+      "heading": 215.064,
+      "confidenceLevel": "medium",
+      "sourceCount": 1,
+      "count": 1,
+      "updatedAt": "2026-12-27T14:50:08Z",
+      "explanationShort": "БпЛА курсом на Вовчок. Підтверджень: 1.",
+      "status": "active",
+      "confirmedAt": "2026-12-27T14:50:08Z",
+      "uncertaintyKm": 25,
+      "positionQuality": "approx",
+      "lifecycle": "uncertain",
+      "displayConfidence": "medium",
+      "destination": true,
+      "presumptiveCourse": true
+    }
+  },
+  "last_threat_update": 1798383433.962667,
+  "last_weather_check": 1798383432.266293,
+  "last_promo_check": 1798383432.266293,
   "last_digest_check": 1798324152.06319,
   "district_alert_active": true,
   "district_alert_initialized": true,

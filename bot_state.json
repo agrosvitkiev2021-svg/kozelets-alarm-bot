@@ -1,10 +1,10 @@
 {
   "active_threats": {},
   "last_threat_update": 1798310847.698892,
-  "last_weather_check": 1798336203.702084,
-  "last_promo_check": 1798324152.06319,
+  "last_weather_check": 1798357938.248756,
+  "last_promo_check": 1798357938.248756,
   "last_digest_check": 1798324152.06319,
-  "district_alert_active": false,
+  "district_alert_active": true,
   "district_alert_initialized": true,
   "last_news_check": 1796933683.292633,
   "published_news": [

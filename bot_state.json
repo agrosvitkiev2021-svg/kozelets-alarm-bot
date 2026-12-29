@@ -1,8 +1,151 @@
 {
-  "active_threats": {},
-  "last_threat_update": 1798426304.416322,
-  "last_weather_check": 1798544448.07237,
-  "last_promo_check": 1798544448.07237,
+  "active_threats": {
+    "trk_00483817": {
+      "id": "trk_00483817",
+      "type": "uav",
+      "title": "Група БпЛА (3+)",
+      "region": "Чернігівська область",
+      "district": "",
+      "locality": "Олишівка",
+      "lat": 51.161779667995994,
+      "lon": 31.27183166129328,
+      "heading": null,
+      "confidenceLevel": "high",
+      "sourceCount": 2,
+      "count": 3,
+      "updatedAt": "2026-12-29T19:03:36Z",
+      "explanationShort": "БпЛА — Олишівка, Чернігівська область. Підтверджень: 2.",
+      "status": "active",
+      "confirmedAt": "2026-12-29T18:56:38Z",
+      "uncertaintyKm": 13.9,
+      "positionQuality": "confirmed",
+      "trail": [
+        {
+          "lat": 51.05656,
+          "lon": 31.15338,
+          "t": "2026-12-29T18:28:36Z"
+        },
+        {
+          "lat": 51.161779667995994,
+          "lon": 31.27183166129328,
+          "t": "2026-12-29T19:03:36Z"
+        }
+      ],
+      "lifecycle": "confirmed",
+      "displayConfidence": "high"
+    },
+    "trk_00483838": {
+      "id": "trk_00483838",
+      "type": "uav",
+      "title": "БпЛА",
+      "region": "Чернігівська область",
+      "district": "",
+      "locality": "Олишівка",
+      "lat": 51.2987319986922,
+      "lon": 31.401118185270846,
+      "heading": 207.051,
+      "confidenceLevel": "medium",
+      "sourceCount": 2,
+      "updatedAt": "2026-12-29T19:06:10Z",
+      "explanationShort": "БпЛА курсом на Олишівка. Підтверджень: 2.",
+      "status": "active",
+      "confirmedAt": "2026-12-29T19:06:10Z",
+      "uncertaintyKm": 10,
+      "positionQuality": "approx",
+      "trail": [
+        {
+          "lat": 51.52608,
+          "lon": 31.7118,
+          "t": "2026-12-29T18:36:30Z"
+        },
+        {
+          "lat": 51.46379,
+          "lon": 31.56417,
+          "t": "2026-12-29T18:55:38Z"
+        },
+        {
+          "lat": 51.41339,
+          "lon": 31.55498,
+          "t": "2026-12-29T18:56:40Z"
+        },
+        {
+          "lat": 51.30897,
+          "lon": 31.4628,
+          "t": "2026-12-29T18:57:41Z"
+        },
+        {
+          "lat": 51.21862,
+          "lon": 31.33582,
+          "t": "2026-12-29T18:58:44Z"
+        }
+      ],
+      "lifecycle": "uncertain",
+      "displayConfidence": "medium",
+      "destination": true,
+      "presumptiveCourse": true
+    },
+    "trk_00483892": {
+      "id": "trk_00483892",
+      "type": "uav",
+      "title": "БпЛА",
+      "region": "Чернігівська область",
+      "district": "",
+      "locality": "Красне",
+      "lat": 51.205953970024936,
+      "lon": 31.32342494525544,
+      "heading": 338.604,
+      "confidenceLevel": "medium",
+      "sourceCount": 1,
+      "updatedAt": "2026-12-29T19:04:52Z",
+      "explanationShort": "БпЛА курсом на Красне. Підтверджень: 1.",
+      "status": "active",
+      "confirmedAt": "2026-12-29T19:04:52Z",
+      "uncertaintyKm": 25,
+      "positionQuality": "approx",
+      "trail": [
+        {
+          "lat": 51.14037,
+          "lon": 31.36464,
+          "t": "2026-12-29T18:59:44Z"
+        },
+        {
+          "lat": 51.2897,
+          "lon": 31.27106,
+          "t": "2026-12-29T19:04:52Z"
+        }
+      ],
+      "lifecycle": "uncertain",
+      "displayConfidence": "medium",
+      "destination": true
+    },
+    "trk_00483907": {
+      "id": "trk_00483907",
+      "type": "uav",
+      "title": "БпЛА",
+      "region": "Чернігівська область",
+      "district": "",
+      "locality": "Красилівка",
+      "lat": 51.27911209462044,
+      "lon": 31.27573658970112,
+      "heading": 212.059,
+      "confidenceLevel": "medium",
+      "sourceCount": 1,
+      "count": 1,
+      "updatedAt": "2026-12-29T19:07:01Z",
+      "explanationShort": "БпЛА курсом на Красилівка. Підтверджень: 1.",
+      "status": "active",
+      "confirmedAt": "2026-12-29T19:07:01Z",
+      "uncertaintyKm": 25,
+      "positionQuality": "approx",
+      "lifecycle": "uncertain",
+      "displayConfidence": "medium",
+      "destination": true,
+      "presumptiveCourse": true
+    }
+  },
+  "last_threat_update": 1798571410.208232,
+  "last_weather_check": 1798571406.59533,
+  "last_promo_check": 1798571406.59533,
   "last_digest_check": 1798515548.413339,
   "district_alert_active": true,
   "district_alert_initialized": true,

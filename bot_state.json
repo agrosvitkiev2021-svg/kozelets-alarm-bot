@@ -1,8 +1,131 @@
 {
-  "active_threats": {},
-  "last_threat_update": 1798614926.960427,
-  "last_weather_check": 1798614926.330691,
-  "last_promo_check": 1798614926.330691,
+  "active_threats": {
+    "trk_00486855": {
+      "id": "trk_00486855",
+      "type": "uav",
+      "title": "БпЛА",
+      "region": "Чернігівська область",
+      "district": "",
+      "locality": "Максим",
+      "lat": 51.17306193667896,
+      "lon": 31.002711833653322,
+      "heading": 300.911,
+      "confidenceLevel": "medium",
+      "sourceCount": 4,
+      "updatedAt": "2026-12-30T15:15:33Z",
+      "explanationShort": "БпЛА курсом на Максим. Підтверджень: 4.",
+      "status": "active",
+      "confirmedAt": "2026-12-30T15:15:33Z",
+      "uncertaintyKm": 25,
+      "positionQuality": "approx",
+      "trail": [
+        {
+          "lat": 51.3729,
+          "lon": 31.64604,
+          "t": "2026-12-30T14:40:44Z"
+        },
+        {
+          "lat": 51.28805,
+          "lon": 31.54106,
+          "t": "2026-12-30T15:07:20Z"
+        },
+        {
+          "lat": 51.21862,
+          "lon": 31.33582,
+          "t": "2026-12-30T15:07:38Z"
+        },
+        {
+          "lat": 51.10276,
+          "lon": 31.21509,
+          "t": "2026-12-30T15:12:28Z"
+        },
+        {
+          "lat": 51.15,
+          "lon": 31.13333,
+          "t": "2026-12-30T15:13:31Z"
+        },
+        {
+          "lat": 51.1579,
+          "lon": 31.04331,
+          "t": "2026-12-30T15:14:33Z"
+        },
+        {
+          "lat": 51.19591,
+          "lon": 30.94189,
+          "t": "2026-12-30T15:15:33Z"
+        }
+      ],
+      "lifecycle": "uncertain",
+      "displayConfidence": "medium",
+      "destination": true
+    },
+    "trk_00486987": {
+      "id": "trk_00486987",
+      "type": "uav",
+      "title": "БпЛА",
+      "region": "Чернігівська область",
+      "district": "",
+      "locality": "Олишівка",
+      "lat": 51.1802620163484,
+      "lon": 31.315894433261434,
+      "heading": 49.7,
+      "confidenceLevel": "high",
+      "sourceCount": 3,
+      "updatedAt": "2026-12-30T15:15:31Z",
+      "explanationShort": "БпЛА — Олишівка, Чернігівська область. Підтверджень: 3.",
+      "status": "active",
+      "velocity": {
+        "bearingDeg": 49.7,
+        "speedKmh": 134.6
+      },
+      "confirmedAt": "2026-12-30T15:15:31Z",
+      "uncertaintyKm": 10,
+      "positionQuality": "confirmed",
+      "trail": [
+        {
+          "lat": 50.908,
+          "lon": 30.779,
+          "t": "2026-12-30T14:50:49Z"
+        },
+        {
+          "lat": 51.05622566737478,
+          "lon": 31.152537461980156,
+          "t": "2026-12-30T15:07:38Z"
+        },
+        {
+          "lat": 51.1802620163484,
+          "lon": 31.315894433261434,
+          "t": "2026-12-30T15:13:15Z"
+        }
+      ],
+      "lifecycle": "tracking",
+      "displayConfidence": "high"
+    },
+    "trk_00487036": {
+      "id": "trk_00487036",
+      "type": "uav",
+      "title": "БпЛА",
+      "region": "Чернігівська область",
+      "district": "",
+      "locality": "Кіпті",
+      "lat": 51.05656,
+      "lon": 31.15338,
+      "heading": null,
+      "confidenceLevel": "medium",
+      "sourceCount": 1,
+      "updatedAt": "2026-12-30T15:13:15Z",
+      "explanationShort": "БпЛА — Кіпті, Чернігівська область. Підтверджень: 1.",
+      "status": "active",
+      "confirmedAt": "2026-12-30T15:13:15Z",
+      "uncertaintyKm": 4,
+      "positionQuality": "confirmed",
+      "lifecycle": "confirmed",
+      "displayConfidence": "medium"
+    }
+  },
+  "last_threat_update": 1798643855.4363,
+  "last_weather_check": 1798643853.64733,
+  "last_promo_check": 1798643853.64733,
   "last_digest_check": 1798614926.330691,
   "district_alert_active": true,
   "district_alert_initialized": true,

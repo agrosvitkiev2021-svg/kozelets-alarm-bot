@@ -1,41 +1,7 @@
 {
   "active_threats": {
-    "trk_00483817": {
-      "id": "trk_00483817",
-      "type": "uav",
-      "title": "Група БпЛА (3+)",
-      "region": "Чернігівська область",
-      "district": "",
-      "locality": "Олишівка",
-      "lat": 51.161779667995994,
-      "lon": 31.27183166129328,
-      "heading": null,
-      "confidenceLevel": "high",
-      "sourceCount": 2,
-      "count": 3,
-      "updatedAt": "2026-12-29T19:03:36Z",
-      "explanationShort": "БпЛА — Олишівка, Чернігівська область. Підтверджень: 2.",
-      "status": "active",
-      "confirmedAt": "2026-12-29T18:56:38Z",
-      "uncertaintyKm": 13.9,
-      "positionQuality": "confirmed",
-      "trail": [
-        {
-          "lat": 51.05656,
-          "lon": 31.15338,
-          "t": "2026-12-29T18:28:36Z"
-        },
-        {
-          "lat": 51.161779667995994,
-          "lon": 31.27183166129328,
-          "t": "2026-12-29T19:03:36Z"
-        }
-      ],
-      "lifecycle": "confirmed",
-      "displayConfidence": "high"
-    },
-    "trk_00483838": {
-      "id": "trk_00483838",
+    "trk_00484738": {
+      "id": "trk_00484738",
       "type": "uav",
       "title": "БпЛА",
       "region": "Чернігівська область",
@@ -45,38 +11,38 @@
       "lon": 31.401118185270846,
       "heading": 207.051,
       "confidenceLevel": "medium",
-      "sourceCount": 2,
-      "updatedAt": "2026-12-29T19:06:10Z",
-      "explanationShort": "БпЛА курсом на Олишівка. Підтверджень: 2.",
+      "sourceCount": 4,
+      "updatedAt": "2026-12-30T00:28:51Z",
+      "explanationShort": "БпЛА курсом на Олишівка. Підтверджень: 4.",
       "status": "active",
-      "confirmedAt": "2026-12-29T19:06:10Z",
+      "confirmedAt": "2026-12-30T00:28:51Z",
       "uncertaintyKm": 10,
       "positionQuality": "approx",
       "trail": [
         {
-          "lat": 51.52608,
-          "lon": 31.7118,
-          "t": "2026-12-29T18:36:30Z"
+          "lat": 51.29892,
+          "lon": 30.91984,
+          "t": "2026-12-29T23:55:29Z"
         },
         {
-          "lat": 51.46379,
-          "lon": 31.56417,
-          "t": "2026-12-29T18:55:38Z"
+          "lat": 51.21894262073628,
+          "lon": 31.33414872012607,
+          "t": "2026-12-30T00:08:03Z"
         },
         {
-          "lat": 51.41339,
-          "lon": 31.55498,
-          "t": "2026-12-29T18:56:40Z"
+          "lat": 51.21479,
+          "lon": 31.06486,
+          "t": "2026-12-30T00:12:29Z"
         },
         {
-          "lat": 51.30897,
-          "lon": 31.4628,
-          "t": "2026-12-29T18:57:41Z"
+          "lat": 51.19591,
+          "lon": 30.94189,
+          "t": "2026-12-30T00:14:32Z"
         },
         {
           "lat": 51.21862,
           "lon": 31.33582,
-          "t": "2026-12-29T18:58:44Z"
+          "t": "2026-12-30T00:18:33Z"
         }
       ],
       "lifecycle": "uncertain",
@@ -84,59 +50,52 @@
       "destination": true,
       "presumptiveCourse": true
     },
-    "trk_00483892": {
-      "id": "trk_00483892",
+    "trk_00484854": {
+      "id": "trk_00484854",
       "type": "uav",
       "title": "БпЛА",
       "region": "Чернігівська область",
       "district": "",
-      "locality": "Красне",
-      "lat": 51.205953970024936,
-      "lon": 31.32342494525544,
-      "heading": 338.604,
+      "locality": "Серединка",
+      "lat": 51.31642446976499,
+      "lon": 31.292408992247267,
+      "heading": 213.061,
       "confidenceLevel": "medium",
       "sourceCount": 1,
-      "updatedAt": "2026-12-29T19:04:52Z",
-      "explanationShort": "БпЛА курсом на Красне. Підтверджень: 1.",
+      "count": 1,
+      "updatedAt": "2026-12-30T00:32:03Z",
+      "explanationShort": "БпЛА курсом на Серединка. Підтверджень: 1.",
       "status": "active",
-      "confirmedAt": "2026-12-29T19:04:52Z",
+      "confirmedAt": "2026-12-30T00:32:03Z",
       "uncertaintyKm": 25,
       "positionQuality": "approx",
       "trail": [
         {
-          "lat": 51.14037,
-          "lon": 31.36464,
-          "t": "2026-12-29T18:59:44Z"
+          "lat": 51.81734,
+          "lon": 31.72604,
+          "t": "2026-12-30T00:23:37Z"
         },
         {
-          "lat": 51.2897,
-          "lon": 31.27106,
-          "t": "2026-12-29T19:04:52Z"
+          "lat": 51.57042,
+          "lon": 31.6613,
+          "t": "2026-12-30T00:26:42Z"
+        },
+        {
+          "lat": 51.46379,
+          "lon": 31.56417,
+          "t": "2026-12-30T00:27:59Z"
+        },
+        {
+          "lat": 51.23307,
+          "lon": 31.23965,
+          "t": "2026-12-30T00:31:02Z"
+        },
+        {
+          "lat": 51.241027143024084,
+          "lon": 31.214042466995227,
+          "t": "2026-12-30T00:32:03Z"
         }
       ],
-      "lifecycle": "uncertain",
-      "displayConfidence": "medium",
-      "destination": true
-    },
-    "trk_00483907": {
-      "id": "trk_00483907",
-      "type": "uav",
-      "title": "БпЛА",
-      "region": "Чернігівська область",
-      "district": "",
-      "locality": "Красилівка",
-      "lat": 51.27911209462044,
-      "lon": 31.27573658970112,
-      "heading": 212.059,
-      "confidenceLevel": "medium",
-      "sourceCount": 1,
-      "count": 1,
-      "updatedAt": "2026-12-29T19:07:01Z",
-      "explanationShort": "БпЛА курсом на Красилівка. Підтверджень: 1.",
-      "status": "active",
-      "confirmedAt": "2026-12-29T19:07:01Z",
-      "uncertaintyKm": 25,
-      "positionQuality": "approx",
       "lifecycle": "uncertain",
       "displayConfidence": "medium",
       "destination": true,
@@ -144,7 +103,7 @@
     }
   },
   "last_threat_update": 1798571410.208232,
-  "last_weather_check": 1798571406.59533,
+  "last_weather_check": 1798591003.269862,
   "last_promo_check": 1798571406.59533,
   "last_digest_check": 1798515548.413339,
   "district_alert_active": true,
